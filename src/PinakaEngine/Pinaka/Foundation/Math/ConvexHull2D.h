@@ -52,6 +52,8 @@ namespace pke
         long entId() const override;
         Geom_Entity_type getEntityType() const override;
 
+        double getArea() const;
+
     private:
 
         /*

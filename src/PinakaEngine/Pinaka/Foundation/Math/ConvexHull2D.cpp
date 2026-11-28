@@ -334,4 +334,22 @@ namespace pke
     {
         return m_upperX;
     }
+
+    double ConvexHull2D::getArea() const
+    {
+        if (m_hullPoints.size() < 3)
+            return 0.0;
+
+        double area = 0.0;
+
+        for (size_t i = 0; i < m_hullPoints.size(); i++)
+        {
+            const Point2D& current = m_hullPoints[i];
+            const Point2D& next = m_hullPoints[(i + 1) % m_hullPoints.size()];
+
+            area += (current.x() * next.y()) - (next.x() * current.y());
+        }
+
+        return std::abs(area) / 2.0;
+    }
 }
