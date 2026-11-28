@@ -1,6 +1,7 @@
 {
   "C_Cpp.default.cppStandard": "c++20",
   "C_Cpp.errorSquiggles": "enabled",
+  "C_Cpp.debugShortcut": false,
   "files.associations": {
     "*.inl": "cpp"
   },
