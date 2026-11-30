@@ -19,18 +19,28 @@ namespace pke
 		template<typename T>
 		static void swap(T& val1, T& val2);
 
+		template<typename T>
+		static void rotate(std::vector<T>& list, bool isClockwise);
+
+		template<typename T, typename ComparisonFn = std::less<T>>
+		static void sort(std::vector<T>& list, ComparisonFn compare = ComparisonFn{});
+
+		template<typename T, typename ComparisonFn = std::less<T>>
+		static bool binarySearch(const std::vector<T>& list, const T& val, ComparisonFn compare = ComparisonFn{});
+
+		template<typename T>
+		static void reverse(std::vector<T>& list);
 
 	private:
-		template<typename T, typename Compare = std::less<T>>
-		static void selectionSort(T* arr, int size, Compare compare = Compare{});
 
 		template<typename T, typename CompareFn = std::less<T>>
 		static void selectionSort(std::vector<T>& list, CompareFn comparisonFn = CompareFn{});
 
-		static void bubbleSort(std::vector<int>& list);
+		template<typename T>
+		static void rotateClockwise(std::vector<T>& list);
 
-		template<typename T, typename ComparisonFn = std::less<T>>
-		static void bubbleSort(std::vector<T>&list, ComparisonFn compare = ComparisonFn{});
+		template<typename T>
+		static void rotateAnticlockwise(std::vector<T>& list);
 	};
 
 }
