@@ -12,6 +12,8 @@
 #pragma once 
 #include <Pinaka/Core/PinakaEngineInc.h>
 
+typedef pke::Vector<int> IntegerVector;
+
 namespace pke
 {
 	class Algorithm
